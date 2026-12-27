@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+:root {
+  /* color Scheme */
+  --Very-dark-blue: hsl(217, 19%, 35%);
+  --Dark-grayish-blue: hsl(214, 17%, 51%);
+  --Grayish-blue: hsl(212, 23%, 69%);
+  --Light-grayish-blue: hsl(210, 46%, 95%);
+
+  --mainFont: "Manrope", sans-serif;
+}
+
+body {
+  font-size: 13px;
+  font-family: var(--mainFont);
+  font-weight: 500;
+  background-color: var(--Light-grayish-blue);
+}
+
+main {
+  width: 80%;
+  margin: 50vh auto;
+  display: flex;
+  justify-content: center;
+  border-radius: 1rem;
+}
+
+section#preview {
+  border-radius: 1rem 0 0 1rem;
+  img {
+    width: 100%;
+    height: stretch;
+    border-radius: inherit;
+    
+  }
+}
+
+section#article {
+  padding: 20px;
+  background-color: white;
+  border-radius: 0 1rem 1rem 0;
+  width: 100%;
+}
