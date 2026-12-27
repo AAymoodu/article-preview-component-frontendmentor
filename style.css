@@ -63,44 +63,77 @@ section#article {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    div#author{
-        display: flex;
-        align-items: center;
-        gap: 1rem;
-        img{
-            width: 3.75rem;
-            /* height: 2rem; */
-            border-radius: 50%;
-        }
+    div#author {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      img {
+        width: 3.75rem;
+        /* height: 2rem; */
+        border-radius: 50%;
+      }
     }
   }
 }
 
-div#author-details{
-    display: flex;
-    flex-direction: column;
-    gap: 0.2rem;
+div#author-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
 
-    :nth-child(1){
-        color: var(--Very-dark-blue);
-        font-size: 1.25rem;
-        font-weight: 700;
-    }
+  :nth-child(1) {
+    color: var(--Very-dark-blue);
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
 
-    :nth-child(2){
-        color: var(--Grayish-blue);
-        font-size: 1.2rem;
-        font-weight: 500;
-    }
+  :nth-child(2) {
+    color: var(--Grayish-blue);
+    font-size: 1.2rem;
+    font-weight: 500;
+  }
 }
 
-div#part3 button#share-button{
-    background-color: var(--Light-grayish-blue);
-    border: none;
-    width: 3rem;
-    height: 3rem;
-    /* padding: 0.5rem 1.3rem; */
-    border-radius: 50%;
-    cursor: pointer;
-    align-self: flex-end;
+div#part3 button#share-button {
+  background-color: var(--Light-grayish-blue);
+  border: none;
+  width: 3rem;
+  height: 3rem;
+  /* padding: 0.5rem 1.3rem; */
+  border-radius: 50%;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+    width: 90%;
+    margin: 10vh auto;
+  }
+  /* section#preview {
+    border-radius: 1rem 1rem 0 0;
+    img {
+      width: 100%;
+      height: stretch;
+      border-radius: inherit;
+    }
+  }
+  section#article {
+    border-radius: 0 0 1rem 1rem;
+    padding: 2rem;
+    div#part1 {
+      font-size: clamp(1.5rem, 2vw, 2rem);
+      margin-bottom: 1.5rem;
+    }
+    div#part2 {
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      margin-bottom: 2rem;
+    }
+    div#part3 button#share-button {
+      width: clamp(3rem, 5vw, 4rem);
+      height: clamp(3rem, 5vw, 4rem);
+      align-self: flex-start;
+    }
+  } */
 }
