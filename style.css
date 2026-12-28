@@ -24,7 +24,7 @@ body {
 main {
   /* width: 70%; */
   /* width: clamp(70%, 80%, 90%); */
-  width: clamp(300px, 80%, 1000px);
+  width: clamp(18.75rem, 85%, 62.5rem);
   margin: 50vh auto;
   display: flex;
   justify-content: center;
