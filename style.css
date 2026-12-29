@@ -107,6 +107,43 @@ div#part3 button#share-button {
   /* align-self: flex-end; */
 }
 
+div#for_Popover {
+  width: 60%;
+  margin: 1rem auto;
+
+  [data-popover_part="part1"],
+  [data-popover_part="part2"] {
+    background-color: var(--Very-dark-blue);
+    padding: 1.2rem 1.65rem;
+    display: flex;
+    place-content: center center;
+    border-radius: 0.5rem;
+    max-width: 100%;
+    justify-content: space-between;
+    position: relative;
+    span {
+      text-transform: uppercase;
+      font-family: var(--mainFont);
+      font-size: 1rem;
+      letter-spacing: 0.25em;
+      color: var(--Dark-grayish-blue);
+    }
+  }
+  div[data-popover_part="part1"] {
+    z-index: 10;
+  }
+  div[data-popover_part="part2"] {
+    /* width: 10rem;
+    height: 10rem; */
+    width: 20%;
+    margin: 0 auto;
+    border-radius: 100% 0;
+    /* padding: 0; */
+    rotate: 303deg;
+    margin-top: -2.3rem;
+    z-index: 1;
+  }
+}
 @media (max-width: 768px) {
   main {
     flex-direction: column;
