@@ -60,8 +60,8 @@
             <img src="./images/icon-share.svg" alt="Share" />
           </button>
         </div>
-        <div id="for_Popover" >
-          <div data-popover_part="part1" style="text-transform: uppercase;">
+        <div id="for_Popover">
+          <div data-popover_part="part1" style="text-transform: uppercase">
             <span>Share</span>
             <img src="./images/icon-facebook.svg" alt="facebook" />
             <img src="./images/icon-twitter.svg" alt="twitter" />
@@ -81,10 +81,10 @@
     <script src="https://unpkg.com/@popperjs/core@2/dist/umd/popper.min.js"></script>
     <script src="https://unpkg.com/tippy.js@6/dist/tippy-bundle.umd.js"></script>
 
-    <script>
+    <!--<script>
       // const template = document.querySelector('[data-popover_part="part1"]')
       const template = document.querySelector("#for_Popover");
-      console.log(template);
+      // console.log(template);
 
       tippy("#share-button", {
         trigger: 'click',
@@ -93,6 +93,7 @@
         // content: '<div data-popover_part="part1"><span>Share</span><img src="./images/icon-facebook.svg" alt="facebook" /><img src="./images/icon-twitter.svg" alt="twitter" /><img src="./images/icon-pinterest.svg" alt="pinterest" /> </div>',
         allowHTML: true,
       });
-    </script>
+    </script> -->
+    <script src="script-for-tippy.js"></script>
   </body>
 </html>
