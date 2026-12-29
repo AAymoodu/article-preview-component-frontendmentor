@@ -2,7 +2,7 @@
 
      // const template = document.querySelector('[data-popover_part="part1"]')
       const template = document.querySelector("#for_Popover");
-      console.log(template);
+      // console.log(template);
 
       tippy("#share-button", {
         trigger: 'click',
