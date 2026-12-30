@@ -12,7 +12,7 @@ if (viewportWidth <= 768) {
 
   const lastchild = articleChildren[2];
 
-  console.log(lastchild);
+  // console.log(lastchild);
   lastchild.style.paddingBottom = "2rem";
 }
 
