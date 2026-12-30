@@ -27,7 +27,7 @@ window.addEventListener("resize", () => {
 
     const lastchild = articleChildren[2];
 
-    console.log(lastchild);
+    // console.log(lastchild);
     lastchild.style.paddingBottom = "2rem";
   } else {
     articleChildren.forEach((child) => {
